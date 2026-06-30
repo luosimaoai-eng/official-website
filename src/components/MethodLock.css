@@ -1,0 +1,148 @@
+.method-lock-wrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 42px auto 56px;
+  user-select: none;
+}
+
+.method-lock-label {
+  margin-bottom: 18px;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: rgba(232, 220, 200, 0.58);
+  letter-spacing: 0.08em;
+}
+
+.method-lock-caption {
+  margin-top: 20px;
+  color: rgba(232, 220, 200, 0.68);
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+}
+
+.combination-lock {
+  position: relative;
+  display: flex;
+  gap: 1.25rem;
+  user-select: none;
+  transform: scale(1.05);
+}
+
+.dial {
+  width: 38px;
+  height: 124px;
+  overflow: hidden;
+  perspective: 500px;
+  border-radius: 12px / 250px;
+  outline: solid 2px rgba(10, 14, 26, 0.95);
+  outline-offset: 1px;
+  filter:
+    drop-shadow(4px 0 0 rgba(0, 0, 0, 0.35))
+    drop-shadow(8px 10px 16px rgba(0, 0, 0, 0.35))
+    drop-shadow(12px 16px 34px rgba(198, 167, 94, 0.18))
+    drop-shadow(-12px -16px 42px rgba(232, 220, 200, 0.16))
+    contrast(1.35);
+  box-shadow:
+    -2px -3px 0 4px rgba(255, 255, 255, 0.08),
+    0 -3px 0 2px rgba(232, 220, 200, 0.92),
+    0 2px 0 3px rgba(198, 167, 94, 0.42),
+    0 4px 0 4px rgba(0, 0, 0, 0.55);
+  background: linear-gradient(180deg, #f7f3ec, #8f8675 42%, #181f31 100%);
+}
+
+.dial::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(10, 14, 26, 0.92) 38%, transparent 40.5%),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.96), 48%, rgba(10, 14, 26, 0.94));
+  background-position:
+    0 16px,
+    0 0;
+  background-repeat: no-repeat;
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+}
+
+.nonagon {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  top: 36px;
+  transform-style: preserve-3d;
+  transform-origin: 0 24px;
+  transition: transform 420ms ease;
+}
+
+.face {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 47px;
+  background: linear-gradient(180deg, #f7f3ec 0%, #c6a75e 45%, #6f6250 100%);
+  box-shadow:
+    0 -3px 1px 2px rgba(0, 0, 0, 0.45),
+    0 0 1px 3px rgba(255, 255, 255, 0.75);
+  font-family: "Lucida Console", Courier, monospace;
+  font-size: 1.65em;
+  font-weight: 800;
+  text-shadow:
+    1px 1px 0.5px rgba(255, 255, 255, 0.9),
+    -1px -1px 0.5px rgba(0, 0, 0, 0.25);
+  color: rgba(10, 14, 26, 0.82);
+  -webkit-text-stroke: 1px rgba(232, 220, 200, 0.28);
+}
+
+.face::before,
+.face::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 4px;
+  border: 0.5px solid rgba(10, 14, 26, 0.25);
+}
+
+.face::before {
+  left: 0;
+  background-color: rgba(255, 255, 255, 0.45);
+}
+
+.face::after {
+  right: 0;
+  background-color: rgba(10, 14, 26, 0.3);
+}
+
+.face span {
+  position: absolute;
+  pointer-events: none;
+}
+
+.face-0 { transform: rotateX(0deg) translateZ(71px); }
+.face-1 { transform: rotateX(-36deg) translateZ(71px); }
+.face-2 { transform: rotateX(-72deg) translateZ(71px); }
+.face-3 { transform: rotateX(-108deg) translateZ(71px); }
+.face-4 { transform: rotateX(-144deg) translateZ(71px); }
+.face-5 { transform: rotateX(-180deg) translateZ(71px); }
+.face-6 { transform: rotateX(-216deg) translateZ(71px); }
+.face-7 { transform: rotateX(-252deg) translateZ(71px); }
+.face-8 { transform: rotateX(-288deg) translateZ(71px); }
+.face-9 { transform: rotateX(-324deg) translateZ(71px); }
+
+@media (max-width: 768px) {
+  .method-lock-wrap {
+    margin: 32px auto 42px;
+  }
+
+  .combination-lock {
+    transform: scale(0.92);
+    gap: 1rem;
+  }
+
+  .method-lock-caption {
+    font-size: 0.82rem;
+  }
+}

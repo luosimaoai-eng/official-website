@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <script>
+      (function() {
+        try {
+          var _fetch = window.fetch;
+          Object.defineProperty(window, 'fetch', {
+            get: function() { return _fetch; },
+            set: function(val) { _fetch = val; },
+            configurable: true,
+            enumerable: true
+          });
+        } catch(e) {}
+      })();
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>螺絲帽先生｜AI 跨媒體整合顧問｜AI導入、自動化、網站、SEO/GEO與數位廣告整合</title>
+    <meta name="description" content="螺絲帽先生協助中小企業整合 AI 導入、自動化流程、WordPress網站、Ragic企業系統、SEO/GEO、Google商家、Google Ads、社群營運、聲譽管理與緊急公關處理，打造真正能落地執行的跨媒體整合解決方案。" />
+    <meta name="keywords" content="AI 跨媒體整合顧問, AI 導入, AI 自動化, WordPress 網站, Ragic 系統, SEO GEO, Google 商家, Google Ads 代操, 社群營運, 聲譽管理, 緊急公關處理, 維基百科協助, G2 驗證, 客製網站, 一頁式網站, 廣告落地頁, 品牌顧問" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&family=Outfit:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

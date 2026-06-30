@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8DCC8" />
+      <stop offset="50%" stop-color="#C6A75E" />
+      <stop offset="100%" stop-color="#8A7339" />
+    </linearGradient>
+  </defs>
+  <g id="metallic-logo">
+    <path d="M100 10 L178 55 L178 145 L100 190 L22 145 L22 55 Z" stroke="url(#goldGrad)" stroke-width="6" fill="#1F2A44" />
+    <path d="M100 35 L156 67 L156 133 L100 165 L44 133 L44 67 Z" fill="rgba(198, 167, 94, 0.15)" stroke="#C6A75E" stroke-width="2"/>
+    <!-- Screw cap center design -->
+    <circle cx="100" cy="100" r="28" fill="#1F2A44" stroke="url(#goldGrad)" stroke-width="5"/>
+    <polygon points="100 82, 115 90, 115 110, 100 118, 85 110, 85 90" fill="url(#goldGrad)"/>
+    <circle cx="100" cy="100" r="8" fill="#1F2A44"/>
+  </g>
+</svg>
